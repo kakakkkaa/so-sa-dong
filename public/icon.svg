@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="사고 동반자">
+  <rect width="512" height="512" rx="113" fill="#1B1E26"/>
+  <line x1="256" y1="138" x2="256" y2="374" stroke="#3A4254" stroke-width="9" stroke-linecap="round"/>
+  <!-- thesis (正) -->
+  <circle cx="256" cy="138" r="27" fill="#7BA0C9"/>
+  <!-- antithesis (反) -->
+  <circle cx="256" cy="374" r="27" fill="#C68F63"/>
+  <!-- synthesis (合) — emphasized center -->
+  <circle cx="256" cy="256" r="54" fill="none" stroke="#C9B27E" stroke-width="8"/>
+  <circle cx="256" cy="256" r="34" fill="#C9B27E"/>
+</svg>
